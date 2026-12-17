@@ -1,4 +1,4 @@
-# LangChain Models Playground
+# LangChain Models
 
 Hands-on experiments with **LangChain** chat models and text embeddings, covering cloud APIs (Google Gemini, Hugging Face Inference), local Hugging Face inference (`TinyLlama`), and semantic document similarity search.
 
