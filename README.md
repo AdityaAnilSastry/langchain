@@ -1,4 +1,5 @@
-# LangChain Models
+
+# LangChain
 
 Hands-on experiments with **LangChain** chat models and text embeddings, covering cloud APIs (Google Gemini, Hugging Face Inference), local Hugging Face inference (`TinyLlama`), and semantic document similarity search.
 
@@ -13,6 +14,11 @@ Hands-on experiments with **LangChain** chat models and text embeddings, coverin
 ├── EmbeddedModels/
 │   ├── HFLocalEmbed.py          # Single & batch sentence embeddings (all-MiniLM-L6-v2)
 │   └── document_similarity.py   # Cosine similarity semantic search over documents
+├── prompt/
+│   ├── chat.txt                 # Sample conversation history
+│   ├── chatbot.py               # Chatbot with manually maintained chat history
+│   ├── chatbot2.py              # Chatbot using LangChain message classes
+│   └── messages.py              # ChatPromptTemplate and MessagesPlaceholder
 ├── .gitignore
 └── requirements.txt
 ```
@@ -22,6 +28,8 @@ Hands-on experiments with **LangChain** chat models and text embeddings, coverin
 * **Local Chat Inference:** Running `TinyLlama/TinyLlama-1.1B-Chat-v1.0` locally via `HuggingFacePipeline` and `transformers`.
 * **Local Text Embeddings:** Generating 384-dimensional dense vectors using `sentence-transformers/all-MiniLM-L6-v2`.
 * **Semantic Similarity Search:** Ranking candidate documents against a user query using `scikit-learn` cosine similarity and NumPy (`np.argmax`).
+* **Chat History Management:** Maintaining conversational history using Python lists and LangChain's built-in message classes (`SystemMessage`, `HumanMessage`, `AIMessage`).
+* **Prompt Templates:** Using `ChatPromptTemplate` and `MessagesPlaceholder` to dynamically insert conversation history and user queries into structured chat prompts.
 
 ## Setup & Installation
 
@@ -60,4 +68,7 @@ Run any script from the project root:
 python ChatModels/google.py
 python ChatModels/HFLocal.py
 python EmbeddedModels/document_similarity.py
+python prompt/chatbot.py
+python prompt/chatbot2.py
+python prompt/messages.py
 ```
