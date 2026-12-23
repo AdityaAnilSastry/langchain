@@ -1,5 +1,5 @@
-#Using the inbuit Message options in Langchain
-#Message are used to distinguish between the user, system and AI in the chat history
+#Using the inbuit Message option in Langchain
+#Messages are used to distinguish between the user, system and AI in the chat history
 from langchain_google_genai import ChatGoogleGenerativeAI
 from dotenv import load_dotenv
 from langchain_core.messages import SystemMessage, HumanMessage, AIMessage

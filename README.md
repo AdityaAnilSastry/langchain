@@ -35,8 +35,8 @@ Hands-on experiments with **LangChain** chat models and text embeddings, coverin
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com<your-username>/langchain-models-playground.git
-   cd langchain-models-playground
+   git clone https://github.com<your-username>/langchain.git
+   cd langchain
    ```
 
 2. **Create and activate a virtual environment:**
