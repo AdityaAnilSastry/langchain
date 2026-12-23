@@ -3,6 +3,9 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-model = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite")
+model = ChatGoogleGenerativeAI(
+    model="gemini-3.5-flash-lite",
+    max_output_tokens = 500
+)
 result = model.invoke("What is the capital of India")
 print(result.text)
